@@ -1,0 +1,7 @@
+{
+  "name": "AI Sketch Mirror",
+  "description": "Turn your webcam sketches into AI masterpieces with self-portrait integration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
